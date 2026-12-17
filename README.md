@@ -1,2 +1,15 @@
-# web-design-portfolio
-网页设计作品集，改造自 htharding/webportfolio (MIT)
+# 网页设计作品集
+
+这是一个基于真实开源项目改造的静态网站，用于展示前端模板理解与工程化改造能力。
+
+- 上游项目：https://github.com/htharding/webportfolio
+- 许可证：MIT（原作者版权声明见 [LICENSE](LICENSE)，完整保留）
+- 入口页面：`index.html`
+
+## 本次改动
+- 将页面标题改为本站主题
+- 在页面顶部添加来源署名横幅，明确标注上游与 MIT 许可
+- 接入匿名访问统计脚本
+- 保留上游全部样式、结构与资源文件
+
+本站的设计与主体代码归功于上游作者；本站作者的贡献限于上述改造项。
